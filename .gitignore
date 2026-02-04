@@ -1,0 +1,15 @@
+# Python (Arquivos temporários de execução)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows (Lixo do sistema)
+Thumbs.db
+desktop.ini
+
+# Mac (Já que você usa os dois, vamos prevenir)
+.DS_Store
+
+# Ambientes virtuais (Muito importante para o futuro)
+venv/
+env/
